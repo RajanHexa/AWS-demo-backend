@@ -1,0 +1,16 @@
+{
+  "name": "simple-add-api",
+  "version": "1.0.0",
+  "description": "Lightweight REST API for addition, EC2 and CloudFront ready",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
